@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facet Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the Facet iPhone app.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header site-header-solid">
+    <div class="container nav">
+      <a class="wordmark" href="../">Facet</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a aria-current="page" href="./">Privacy</a>
+        <a href="../support/">Support</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reading-header">
+        <p class="eyebrow">PRIVACY POLICY</p>
+        <h1>Facet Privacy Policy</h1>
+        <p class="hero-copy">Last updated April 29, 2026.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container prose">
+        <p>
+          Facet is designed as a privacy-first iPhone app for personal facial review.
+          This policy explains what data the app stores on your device, what limited
+          metadata may be transmitted off device, and the controls available to you.
+        </p>
+
+        <h2>1. What stays on your iPhone</h2>
+        <p>
+          Facet is designed to process face capture, depth, and measurement work on your device.
+          Scan images, face geometry, and raw measurement inputs are intended to remain on your iPhone.
+        </p>
+        <p>The app stores the following locally on your device:</p>
+        <ul>
+          <li>your first name, self-reported GLP-1 status, and primary goal</li>
+          <li>scan results, baseline values, and generated note text</li>
+          <li>weekly reminder preferences</li>
+          <li>local app identifiers used for privacy-preserving app operations</li>
+        </ul>
+
+        <h2>2. What may be sent off device</h2>
+        <p>
+          When you ask Facet to generate a note, the app sends a limited request payload through
+          the Facet note-generation proxy. That payload is designed to include:
+        </p>
+        <ul>
+          <li>first name</li>
+          <li>self-reported GLP-1 status</li>
+          <li>primary goal</li>
+          <li>Facet score and score deltas</li>
+          <li>weeks since baseline</li>
+          <li>up to three prior suggestions for continuity</li>
+        </ul>
+        <p>
+          The note request is designed not to include scan photos, face mesh data, raw depth captures,
+          or biometric templates.
+        </p>
+
+        <h2>3. Purchases and subscriptions</h2>
+        <p>
+          In-app purchases are handled by Apple through StoreKit. Facet receives subscription status
+          and related purchase information needed to unlock paid features, restore purchases, and show
+          renewal state inside the app.
+        </p>
+
+        <h2>4. Anonymous product analytics</h2>
+        <p>
+          The Facet codebase includes an anonymous analytics hook for events such as onboarding completion,
+          paywall views, and subscription conversion. In the current repository, that analytics pipeline is
+          disabled until a project key is configured. If it is enabled in a production release, events are
+          designed to use a random app-specific identifier rather than your Apple ID or your real name.
+        </p>
+
+        <h2>5. Service providers</h2>
+        <p>Facet may rely on the following providers to operate app features:</p>
+        <ul>
+          <li>Apple for App Store distribution, purchases, and device platform services</li>
+          <li>Cloudflare Workers or similar infrastructure to validate and forward note-generation requests</li>
+          <li>OpenAI to generate note text from permitted metadata only</li>
+          <li>PostHog or a similar provider for anonymous product analytics, if enabled in a release</li>
+        </ul>
+
+        <h2>6. Retention</h2>
+        <p>
+          On-device data remains on your iPhone until you delete it, remove the app, or reset your device.
+          Facet is designed not to maintain a user account database for your face data. Infrastructure
+          providers may keep short-term security or request logs under their own policies.
+        </p>
+
+        <h2>7. Your controls</h2>
+        <p>You can manage the following directly inside the app:</p>
+        <ul>
+          <li>restore purchases</li>
+          <li>review privacy and terms links</li>
+          <li>delete all local app data</li>
+          <li>manage reminder settings</li>
+        </ul>
+        <p>
+          The delete-all-data action is designed to remove your local profile, baseline, scan history,
+          note history, and local identifiers from the device.
+        </p>
+
+        <h2>8. Children</h2>
+        <p>
+          Facet is not directed to children under 13, and it is not intended for pediatric use.
+        </p>
+
+        <h2>9. Medical disclaimer</h2>
+        <p>
+          Facet is for personal informational use only. It is not a medical device and does not diagnose,
+          treat, cure, or prevent any disease or condition.
+        </p>
+
+        <h2>10. Contact</h2>
+        <p>
+          For privacy questions, contact <a href="mailto:support@facet.app">support@facet.app</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <a class="wordmark" href="../">Facet</a>
+        <p class="footer-copy">Private weekly facial review for iPhone.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a aria-current="page" href="./">Privacy</a>
+        <a href="../support/">Support</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
